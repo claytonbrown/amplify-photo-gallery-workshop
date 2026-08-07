@@ -4,13 +4,13 @@
     "description": "The photo uploads processor",
     "main": "index.js",
     "dependencies": {
-        "aws-appsync": "^3.0.2",
+        "aws-appsync": "^4.1.10",
         "es6-promise": "^4.2.8",
         "graphql-tag": "^2.10.1",
         "isomorphic-fetch": "^2.2.1",
         "minimist": "^1.2.5",
-        "sharp": "^0.24.0",
-        "uuid": "^3.3.2"
+        "sharp": "^0.35.2",
+        "uuid": "^14.0.0"
     },
     "devDependencies": {
         "node-fetch": ">=2.6.1"
